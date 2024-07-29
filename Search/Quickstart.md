@@ -49,7 +49,7 @@ services:
 
 ### config.py
 ```python
-index_search_provider = 'meili'
+index_search_provider = IndexSearchType.meili
 index_search_host = 'http://localhost:7700'.strip('/')
 index_search_auth_key = ''
 index_search_config = dict(
@@ -76,7 +76,7 @@ services:
 
 ### configs.py
 ```python
-index_search_provider = 'typesense'
+index_search_provider = IndexSearchType.typesense
 index_search_host = 'http://localhost:8108'.strip('/')
 index_search_auth_key = 'typesense'
 index_search_config = dict(
@@ -109,7 +109,7 @@ services:
 
 ### configs.py
 ```python
-index_search_provider = 'lnx'
+index_search_provider = IndexSearchType.lnx
 index_search_host = 'http://localhost:8000'.strip('/')
 index_search_config = dict(
     headers={
@@ -138,7 +138,7 @@ services:
 - Must always pass version in calls...
 
 ```python
-index_search_provider = 'quickwit'
+index_search_provider = IndexSearchType.quickwit
 index_search_host = 'http://localhost:7280'.strip('/')
 index_search_config = dict(
     version='0.8.2',
@@ -173,7 +173,7 @@ services:
 
 ### configs.py
 ```python
-index_search_provider = 'manticore'
+index_search_provider = IndexSearchType.manticore
 index_search_host = 'http://localhost'.strip('/')
 index_search_config = dict(
     http=dict(
