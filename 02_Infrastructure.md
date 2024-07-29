@@ -1,4 +1,5 @@
-# Infrastructure
+This is the infrastructure guide for local devs and operators  
+
 - The minimum setup is the backend code + a database
 - Extra features selection and scaling strategy is left to the operator
 

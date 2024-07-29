@@ -1,4 +1,5 @@
-# Architecture
+This is the repo architecture for devs  
+
 - It's still in its infancy (under 5K loc)
 	- Subject to lots of changes
 - It's a web service
@@ -15,7 +16,6 @@
 
 ## Search engine management
 - `search/__main__.py`
-- 
 
 # General directories
 ## `/templates` (Its a mess)
