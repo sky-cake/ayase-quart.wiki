@@ -47,7 +47,7 @@ services:
       - ./data:/meili_data
 ```
 
-### config.py
+### configs.py
 ```python
 index_search_provider = IndexSearchType.meili
 index_search_host = 'http://localhost:7700'.strip('/')
@@ -55,7 +55,7 @@ index_search_auth_key = ''
 index_search_config = dict(
     headers={
         'content-type': 'application/json',
-        # 'Auth': index_search_auth_key,
+        # 'Authorization': f'Bearer {index_search_auth_key}',
     }
 )
 ```
@@ -92,6 +92,7 @@ index_search_config = dict(
 - Version 0.10.0(latest) doesn't work
 - Version 0.9.0 works but uses an older tantivy version
 	- Querying is more verbose
+- Auth key doesn't seem to be required to connect (in 0.9.0)...
 
 ```yml
 services:
@@ -111,9 +112,11 @@ services:
 ```python
 index_search_provider = IndexSearchType.lnx
 index_search_host = 'http://localhost:8000'.strip('/')
+index_search_auth_key = 'hello'
 index_search_config = dict(
     headers={
         'content-type': 'application/json',
+        # 'Authorization': index_search_auth_key,
     }
 )
 ```
