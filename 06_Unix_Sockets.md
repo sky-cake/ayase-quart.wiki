@@ -17,7 +17,7 @@ server {
         error_log /var/log/nginx/ayase_quart.error.log;
 
 	location / {
-		proxy_pass unix:/tmp/aq.sock;
+		proxy_pass http://unix:/tmp/aq.sock;
 		# proxy_pass http://127.0.0.1:9001;
 
 		proxy_buffering off;
