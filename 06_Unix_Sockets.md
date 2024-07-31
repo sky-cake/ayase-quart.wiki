@@ -19,7 +19,6 @@ server {
 	location / {
 		proxy_pass unix:/tmp/aq.sock;
 		# proxy_pass http://127.0.0.1:9001;
-		# proxy_http_version 1.1;
 
 		proxy_buffering off;
 		proxy_request_buffering off;
