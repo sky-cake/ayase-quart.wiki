@@ -5,7 +5,7 @@
 - Ensure `ayase` cannot create files others can rwx other than root
 	- `umask 0007 # as ayase`
 	- hmmm hypercorn has a umask option...
-- Launch the webserver as `ayase`
+- Launch the webserver, [hypercorn](https://hypercorn.readthedocs.io/en/latest/), as `ayase`
 	- `hypercorn -w 6 -b unix:/tmp/aq.sock --log-level WARNING --backlog 500 --umask 0007 main:app`
 - Set the nginx server config:
 ```ini
