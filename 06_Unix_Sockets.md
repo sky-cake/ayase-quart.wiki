@@ -1,11 +1,11 @@
-- Assuming `ayase` is the user running ayase-quart and `http` is the user running nginx, make `http` a member of the group `ayase`
-	- `sudo usermod -a -G ayase http`
+- Assuming `user_ayase` is the user running ayase-quart and `www-data` is the user running nginx, make `www-data` a member of the group `user_ayase`
+	- `sudo usermod -a -G user_ayase www-data`
 - Restart nginx
 	- `sudo systemctl restart nginx`
 - Ensure `ayase` cannot create files others can rwx other than root
-	- `sudo umask 0007 # as ayase`
+	- `sudo umask 0007 # as user_ayase`
 	- hmmm hypercorn has a umask option...
-- Launch the webserver, [hypercorn](https://hypercorn.readthedocs.io/en/latest/), as `ayase`
+- Launch the webserver, [hypercorn](https://hypercorn.readthedocs.io/en/latest/), as `user_ayase`
 	- `hypercorn -w 6 -b 127.0.0.1:9001 --log-level WARNING --backlog 500 --umask 0007 main:app`
 - Set the nginx server config:
 
