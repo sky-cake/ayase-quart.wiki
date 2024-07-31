@@ -24,7 +24,7 @@ server {
 		proxy_request_buffering off;
 		proxy_redirect off;
 
-		client_max_body_size 15M;
+		client_max_body_size 5M;
 
 		proxy_read_timeout 300;
 		proxy_connect_timeout 300;
