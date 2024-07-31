@@ -12,7 +12,7 @@
 server {
 	listen 80 http2;
 	server_name aq; # this is where you'd replace "aq" with "www.domain.org domain.org"
-        root /var/www/html/ayase_quart;
+        root /var/www/html/ayase-quart/src;
         access_log /var/log/nginx/ayase_quart.access.log;
         error_log /var/log/nginx/ayase_quart.error.log;
 
