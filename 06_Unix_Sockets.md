@@ -11,8 +11,10 @@
 ```ini
 server {
 	listen 80 http2;
-	server_name aq;
-        root /var/www/html;
+	server_name aq; # this is where you'd replace "aq" with "www.domain.org domain.org"
+        root /var/www/html/ayase_quart;
+        access_log /var/log/nginx/ayase_quart.access.log;
+        error_log /var/log/nginx/ayase_quart.error.log;
 
 	location / {
 		proxy_pass unix:/tmp/aq.sock;
@@ -35,6 +37,7 @@ server {
 	}
 
 	# uncomment to enable HTTPS
+        # certbot can take care of all of this
 
 	# listen 443 ssl http2;
 	# ssl_certificate /path/to/your/fullchain.pem;
