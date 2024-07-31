@@ -10,13 +10,14 @@
 - Set the nginx server config:
 ```ini
 server {
-	listen 80;
+	listen 80 http2;
 	server_name aq;
+        root /var/www/html;
 
 	location / {
 		proxy_pass unix:/tmp/aq.sock;
 		# proxy_pass http://127.0.0.1:9001;
-		proxy_http_version 1.1;
+		# proxy_http_version 1.1;
 
 		proxy_buffering off;
 		proxy_request_buffering off;
@@ -33,9 +34,9 @@ server {
 		proxy_set_header X-Forwarded-Proto $scheme;
 	}
 
-	# uncommen to enable HTTPS
+	# uncomment to enable HTTPS
 
-	# listen 443 ssl;
+	# listen 443 ssl http2;
 	# ssl_certificate /path/to/your/fullchain.pem;
 	# ssl_certificate_key /path/to/your/privkey.pem;
 	# include /etc/nginx/snippets/ssl-params.conf;
