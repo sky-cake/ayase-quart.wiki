@@ -2,7 +2,7 @@
 	- `sudo usermod -a -G user_ayase www-data`
 - Restart nginx
 	- `sudo systemctl restart nginx`
-- Ensure `ayase` cannot create files others can rwx other than root
+- Ensure `user_ayase` cannot create files others can rwx other than root
 	- `sudo umask 0007 # as user_ayase`
 	- hmmm hypercorn has a umask option...
 - Launch the webserver, [hypercorn](https://hypercorn.readthedocs.io/en/latest/), as `user_ayase`
