@@ -72,9 +72,9 @@ This is the repo architecture for devs
 	- admin is for admin/operators/moderators
 ## `asagi_converter.py`
 - Junk drawer of code for various problems
+	- started as conversions between asagi storage schema and internal model
 	- query fragment generators
 	- post parsing & rendering
-	- dealing with the horror of the asagi schema
 
 ## `utils.py`
 - Another junk drawer file, will probably be refactored away

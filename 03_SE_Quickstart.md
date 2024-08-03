@@ -40,7 +40,7 @@ services:
     environment:
       MEILI_ENV: development # for the gui
         # MEILI_MASTER_KEY: 'hereisalongproductionkey'
-      MEILI_NO_ANALYTICS: "" # not sure this does anything
+      MEILI_NO_ANALYTICS: 'no' # not sure this does anything
       MEILI_LOG_LEVEL: 'WARN'
     command: "meilisearch --no-analytics"
     volumes:
