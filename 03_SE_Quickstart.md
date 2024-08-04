@@ -139,12 +139,13 @@ services:
 
 ### configs.py
 - Must always pass version in calls...
+	- But only `major.minor`, not full like `0.8.2`
 
 ```python
 index_search_provider = IndexSearchType.quickwit
 index_search_host = 'http://localhost:7280'.strip('/')
 index_search_config = dict(
-    version='0.8.2',
+    version='0.8',
     headers={
         'content-type': 'application/json',
     }
