@@ -50,7 +50,7 @@ services:
 ### configs.py
 ```python
 index_search_provider = IndexSearchType.meili
-index_search_host = 'http://localhost:7700'.strip('/')
+index_search_host = 'http://localhost:7700'
 index_search_auth_key = ''
 index_search_config = dict(
     headers={
@@ -77,7 +77,7 @@ services:
 ### configs.py
 ```python
 index_search_provider = IndexSearchType.typesense
-index_search_host = 'http://localhost:8108'.strip('/')
+index_search_host = 'http://localhost:8108'
 index_search_auth_key = 'typesense'
 index_search_config = dict(
     headers={
@@ -111,7 +111,7 @@ services:
 ### configs.py
 ```python
 index_search_provider = IndexSearchType.lnx
-index_search_host = 'http://localhost:8000'.strip('/')
+index_search_host = 'http://localhost:8000'
 index_search_auth_key = 'hello'
 index_search_config = dict(
     headers={
@@ -143,7 +143,7 @@ services:
 
 ```python
 index_search_provider = IndexSearchType.quickwit
-index_search_host = 'http://localhost:7280'.strip('/')
+index_search_host = 'http://localhost:7280'
 index_search_config = dict(
     version='0.8',
     headers={
@@ -178,7 +178,7 @@ services:
 ### configs.py
 ```python
 index_search_provider = IndexSearchType.manticore
-index_search_host = 'http://localhost'.strip('/')
+index_search_host = 'http://localhost'
 index_search_config = dict(
     http=dict(
         port=9908,
