@@ -7,7 +7,7 @@
 	- hmmm hypercorn has a umask option...
 - Launch the webserver, [hypercorn](https://hypercorn.readthedocs.io/en/latest/), as `user_ayase`
 	- `hypercorn -w 2 -b 127.0.0.1:9001 --log-level WARNING --backlog 500 --umask 0007 main:app`
-- Set the nginx server config:
+- Set the nginx server config. You may wish to consult https://github.com/sky-cake/server-tools.
 
 ```nginx
 server {
